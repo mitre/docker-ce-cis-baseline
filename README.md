@@ -1,6 +1,6 @@
 # docker-ce-cis-baseline
 
-InSpec profile to validate the secure configuration of Docker Community Edition, against [CIS'](https://www.cisecurity.org/cis-benchmarks/) Docker Community Edition Benchmark v1.1.0.
+InSpec profile with tests mapped to the [CIS Docker Community Edition Benchmark v1.1.0](https://www.cisecurity.org/cis-benchmarks/). Note that the execution of this profile does not constitute a formal validation of any software system against any CIS Benchmark; for full validation, use [CIS SecureSuite](https://www.cisecurity.org/cis-securesuite).
 
 ## Getting Started  
 It is intended and recommended that InSpec run this profile from a __"runner"__ host (such as a DevOps orchestration server, an administrative management system, or a developer's workstation/laptop) against the target remotely over __winrm__.

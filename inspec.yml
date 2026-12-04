@@ -4,7 +4,7 @@ maintainer: MITRE InSpec Team
 copyright: The MITRE Corporation, 2018
 copyright_email: inspec_support@mitre.org
 license: Apache-2.0
-summary: 'InSpec Validation Profile for CIS Docker CIS'
+summary: "InSpec profile with tests mapped to the CIS Docker Community Edition Benchmark v1.1.0"
 version: 1.1.1
 inspec_version: ">= 4.0"
 
